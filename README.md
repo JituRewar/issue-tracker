@@ -1,6 +1,6 @@
 # CircuitVerse Issue Check
 
-A static, browser-based community tool adapted from [issue-tracker-json](https://github.com/HarshPopat23/issue-tracker-json) to search related issues and pull requests across `CircuitVerse/CircuitVerse` and `CircuitVerse/cv-frontend-vue` (or any repository in `CircuitVerse`) before opening a new one.
+A static, browser-based community tool to search related issues and pull requests across `CircuitVerse/CircuitVerse` and `CircuitVerse/cv-frontend-vue` (or any repository in `CircuitVerse`) before opening a new one.
 
 > **Disclaimer:** This is an independent community tool, not an official CircuitVerse service. It performs lexical similarity ranking and cross-reference detection over GitHub REST API results; it can miss duplicates and cannot decide whether a change is appropriate.
 
