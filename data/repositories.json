@@ -1,0 +1,208 @@
+{
+  "organization": "CircuitVerse",
+  "default_repository": "CircuitVerse/CircuitVerse",
+  "generated_at": "2026-12-15T13:01:40.847Z",
+  "count": 20,
+  "repositories": [
+    {
+      "full_name": "CircuitVerse/CircuitVerse",
+      "name": "CircuitVerse",
+      "description": "CircuitVerse Primary Code Base",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 1289,
+      "stargazers_count": 1302,
+      "pushed_at": "2026-12-14T22:29:14Z"
+    },
+    {
+      "full_name": "CircuitVerse/cv-frontend-vue",
+      "name": "cv-frontend-vue",
+      "description": "Re write of simulator UI in vuejs. ",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 399,
+      "stargazers_count": 77,
+      "pushed_at": "2026-12-13T10:24:08Z"
+    },
+    {
+      "full_name": "CircuitVerse/Interactive-Book",
+      "name": "Interactive-Book",
+      "description": "Interactive Online Book on Digital Logic Design",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 27,
+      "stargazers_count": 166,
+      "pushed_at": "2026-09-02T17:54:10Z"
+    },
+    {
+      "full_name": "CircuitVerse/CircuitVerseDocs",
+      "name": "CircuitVerseDocs",
+      "description": "CircuitVerse Online Documentation",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 41,
+      "stargazers_count": 99,
+      "pushed_at": "2026-05-31T12:44:41Z"
+    },
+    {
+      "full_name": "CircuitVerse/mobile-app",
+      "name": "mobile-app",
+      "description": "Mobile App for CircuitVerse",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 93,
+      "stargazers_count": 94,
+      "pushed_at": "2026-12-03T04:53:59Z"
+    },
+    {
+      "full_name": "CircuitVerse/CircuitVerse-Presentation-Embed",
+      "name": "CircuitVerse-Presentation-Embed",
+      "description": "",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 9,
+      "stargazers_count": 10,
+      "pushed_at": "2025-05-27T09:38:23Z"
+    },
+    {
+      "full_name": "CircuitVerse/community-dashboard",
+      "name": "community-dashboard",
+      "description": "CircuitVerse Community Dashboard",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 33,
+      "stargazers_count": 10,
+      "pushed_at": "2026-10-14T04:06:18Z"
+    },
+    {
+      "full_name": "CircuitVerse/Blog",
+      "name": "Blog",
+      "description": "Blog for updates from circuitverse",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 18,
+      "stargazers_count": 7,
+      "pushed_at": "2026-11-02T04:23:53Z"
+    },
+    {
+      "full_name": "CircuitVerse/recommender",
+      "name": "recommender",
+      "description": "Recommender system for circuits in CircuitVerse",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 0,
+      "stargazers_count": 7,
+      "pushed_at": "2021-08-18T07:31:50Z"
+    },
+    {
+      "full_name": "CircuitVerse/upptime",
+      "name": "upptime",
+      "description": "📈 Uptime monitor and status page for Upptime, powered by @upptime",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 7,
+      "stargazers_count": 3,
+      "pushed_at": "2026-12-14T12:38:57Z"
+    },
+    {
+      "full_name": "CircuitVerse/CircuitVerse-Downpage",
+      "name": "CircuitVerse-Downpage",
+      "description": "Downtime page ",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 7,
+      "stargazers_count": 1,
+      "pushed_at": "2023-12-26T17:52:31Z"
+    },
+    {
+      "full_name": "CircuitVerse/disposable_email",
+      "name": "disposable_email",
+      "description": "",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 1,
+      "stargazers_count": 1,
+      "pushed_at": "2025-01-20T23:19:15Z"
+    },
+    {
+      "full_name": "CircuitVerse/infra",
+      "name": "infra",
+      "description": "WIP repo for infra related code for circuitverse",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 1,
+      "stargazers_count": 1,
+      "pushed_at": "2023-09-01T05:22:23Z"
+    },
+    {
+      "full_name": "CircuitVerse/packages",
+      "name": "packages",
+      "description": "A collection of useful packages maintained by the Flutter team",
+      "archived": false,
+      "has_issues": false,
+      "open_issues_count": 6,
+      "stargazers_count": 1,
+      "pushed_at": "2023-03-08T05:06:26Z"
+    },
+    {
+      "full_name": "CircuitVerse/simple_discussion",
+      "name": "simple_discussion",
+      "description": "A simple, extensible Rails forum",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 10,
+      "stargazers_count": 1,
+      "pushed_at": "2025-08-30T08:24:31Z"
+    },
+    {
+      "full_name": "CircuitVerse/yosys2digitaljs-server",
+      "name": "yosys2digitaljs-server",
+      "description": "Export netlists from Yosys to DigitalJS",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 4,
+      "stargazers_count": 1,
+      "pushed_at": "2025-07-07T05:11:34Z"
+    },
+    {
+      "full_name": "CircuitVerse/.github",
+      "name": ".github",
+      "description": "",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 3,
+      "stargazers_count": 0,
+      "pushed_at": "2023-03-27T18:06:31Z"
+    },
+    {
+      "full_name": "CircuitVerse/gsoc-2025",
+      "name": "gsoc-2025",
+      "description": "",
+      "archived": false,
+      "has_issues": true,
+      "open_issues_count": 0,
+      "stargazers_count": 0,
+      "pushed_at": "2025-03-07T15:31:38Z"
+    },
+    {
+      "full_name": "CircuitVerse/cv-frontend",
+      "name": "cv-frontend",
+      "description": "",
+      "archived": true,
+      "has_issues": true,
+      "open_issues_count": 29,
+      "stargazers_count": 4,
+      "pushed_at": "2022-12-12T08:23:13Z"
+    },
+    {
+      "full_name": "CircuitVerse/cv-electron",
+      "name": "cv-electron",
+      "description": "Electron app for CircuitVerse",
+      "archived": true,
+      "has_issues": true,
+      "open_issues_count": 12,
+      "stargazers_count": 2,
+      "pushed_at": "2022-11-10T18:21:24Z"
+    }
+  ]
+}

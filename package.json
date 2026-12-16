@@ -1,0 +1,19 @@
+{
+  "name": "issue-tracker-circuitverse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Community tool to search related issues and pull requests across CircuitVerse/CircuitVerse and CircuitVerse/cv-frontend-vue before opening a new one.",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "update-repos": "node scripts/update-repositories.mjs",
+    "test:unit": "node --test tests/unit.test.mjs",
+    "test:e2e": "node tests/run-e2e.mjs",
+    "test": "node --test tests/unit.test.mjs && node tests/run-e2e.mjs",
+    "eval": "node tests/eval.mjs",
+    "check": "node --check src/app.js && node --check src/github.js && node --check src/relationships.js && node --check src/search.js && node --check src/storage.js && node --check scripts/update-repositories.mjs && node --check scripts/serve.mjs && node --check tests/eval.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}

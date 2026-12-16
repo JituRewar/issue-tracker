@@ -1,0 +1,268 @@
+{
+  "description": "Verified historical issues and PRs from CircuitVerse/CircuitVerse and CircuitVerse/cv-frontend-vue for retrieval and ranking evaluation.",
+  "corpus": [
+    {
+      "id": 1634,
+      "number": 1634,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "🐞 Bug: Decoder with BitWidth 31 or 32 gets the wrong number of outputs and crashes",
+      "body": "The Decoder lets you set BitWidth anywhere up to 32, which overflows bitshift 1 << n and crashes.",
+      "state": "closed",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [{ "name": "🐞 bug" }, { "name": "pending triage" }],
+      "updated_at": "2026-12-11T11:23:55Z"
+    },
+    {
+      "id": 1639,
+      "number": 1639,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "fix: cap decoder and plexer widths at 10",
+      "body": "Fixes #1634 Decoder, PriorityEncoder, Mux and Demux allowed sizes up to 32, but the pin count comes from 1 << n, which overflows.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-12-11T11:23:55Z"
+    },
+    {
+      "id": 1538,
+      "number": 1538,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "🐞 Bug: LSB/MSB Verilog export returns incorrect bit positions and leaves valid output undriven",
+      "body": "LSB and MSB detectors export Verilog that returns wrong bit positions.",
+      "state": "closed",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [{ "name": "🐞 bug" }],
+      "updated_at": "2026-12-01T10:00:00Z"
+    },
+    {
+      "id": 1539,
+      "number": 1539,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "fix: correct LSB and MSB Verilog exports (#1538)",
+      "body": "Fixes #1538 Correct LSB and MSB Verilog exports in both v0 and v1 so they match simulator behavior.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-12-02T10:00:00Z"
+    },
+    {
+      "id": 1654,
+      "number": 1654,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "🐞 Bug: Counter counts an extra step on every edit while its clock (from a flip-flop or gate) is high",
+      "body": "When a Counter's clock comes from a D flip-flop or gate, it counts up by 1 on every edit.",
+      "state": "closed",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [{ "name": "🐞 bug" }],
+      "updated_at": "2026-12-12T10:00:00Z"
+    },
+    {
+      "id": 1655,
+      "number": 1655,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "fix(simulator): ignore undefined clock in Counter edge detection (#1654)",
+      "body": "Fixes #1654 A Counter whose clock comes through another element like a D flip-flop counted up by 1 on every edit.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-12-13T10:00:00Z"
+    },
+    {
+      "id": 1644,
+      "number": 1644,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "🐞 Bug: Clock Enabled toggle shows ON after the Properties panel re-renders, even when the clock is off",
+      "body": "In Project Properties, the Clock Enabled checkbox is hard-coded as checked after re-render.",
+      "state": "closed",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [{ "name": "🐞 bug" }],
+      "updated_at": "2026-12-10T10:00:00Z"
+    },
+    {
+      "id": 1645,
+      "number": 1645,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "fix: keep Clock Enabled toggle in sync with the clock state (#1644)",
+      "body": "Fixes #1644 The Clock Enabled checkbox in Project Properties was hard-coded as checked.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-12-11T08:00:00Z"
+    },
+    {
+      "id": 1604,
+      "number": 1604,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "fix(themer): use --bg-tabs instead of --bg-tab in theme preview SVG",
+      "body": "Fixes #1603 Fixed --bg-tab to --bg-tabs typo in getThemeCardSvg() in themer.ts.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-12-05T10:00:00Z"
+    },
+    {
+      "id": 1612,
+      "number": 1612,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "fix(themer): clear stale CSS variables on theme switch",
+      "body": "Fixes #1611 Updated updateThemeForStyle() in themer.ts to remove stale theme CSS custom properties.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-12-06T10:00:00Z"
+    },
+    {
+      "id": 1627,
+      "number": 1627,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "fix(simulator): keep Lite Mode toggle synced in mobile and desktop properties panel",
+      "body": "Fixes #1623 Added reactive lightMode state in propertiesPanelStore.ts.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "id": 1357,
+      "number": 1357,
+      "repository": "CircuitVerse/cv-frontend-vue",
+      "title": "🐞 Bug: Duplicate Hex-Bin-Dec Converter dialog rendered with duplicate DOM IDs",
+      "body": "Opening Tools -> Hex-Bin-Dec Converter mounts two duplicate v-dialog elements with duplicate DOM IDs.",
+      "state": "open",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [{ "name": "🐞 bug" }, { "name": "pending triage" }],
+      "updated_at": "2026-11-20T10:00:00Z"
+    },
+    {
+      "id": 8227,
+      "number": 8227,
+      "repository": "CircuitVerse/CircuitVerse",
+      "title": "fix: update RBS collection lockfile so steep check stops hanging (#8194)",
+      "body": "Fixes #8194 The Static type check steep check hangs when RBS collection lockfile is outdated.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-11-25T10:00:00Z"
+    },
+    {
+      "id": 8350,
+      "number": 8350,
+      "repository": "CircuitVerse/CircuitVerse",
+      "title": "Skip development seeds in production (#8341)",
+      "body": "Fixes #8341 db/seeds.rb creates development seeds in production.",
+      "state": "closed",
+      "isPullRequest": true,
+      "merged": true,
+      "labels": [],
+      "updated_at": "2026-11-28T10:00:00Z"
+    },
+    {
+      "id": 7879,
+      "number": 7879,
+      "repository": "CircuitVerse/CircuitVerse",
+      "title": "ActiveRecord::RecordNotUnique: PG::UniqueViolation: ERROR: duplicate key value violates unique constraint index_projects_on_slug_and_author",
+      "body": "PostgreSQL unique constraint violation when saving project slug and author.",
+      "state": "open",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [],
+      "updated_at": "2026-11-10T10:00:00Z"
+    },
+    {
+      "id": 7908,
+      "number": 7908,
+      "repository": "CircuitVerse/CircuitVerse",
+      "title": "🐞 Bug: search tag filter splits and duplicates tags typed with a comma",
+      "body": "The tag filter in search treats a comma as part of a tag name when you type comma-separated tags.",
+      "state": "open",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [],
+      "updated_at": "2026-11-12T10:00:00Z"
+    },
+    {
+      "id": 7102,
+      "number": 7102,
+      "repository": "CircuitVerse/CircuitVerse",
+      "title": "Feature : Auto-Increment Circuit and Project Names to Prevent Duplicates",
+      "body": "Currently users can create multiple circuits or projects with the exact same name.",
+      "state": "open",
+      "isPullRequest": false,
+      "merged": null,
+      "labels": [{ "name": "🌟 feature" }],
+      "updated_at": "2026-10-15T10:00:00Z"
+    }
+  ],
+  "cases": [
+    {
+      "id": "hdl-verilog-cross-term",
+      "category": "cross_terminology",
+      "title": "HDL export gives wrong bit positions for LSB and MSB",
+      "description": "Exporting circuit to HDL leaves valid output undriven.",
+      "relevant": ["CircuitVerse/cv-frontend-vue#1538", "CircuitVerse/cv-frontend-vue#1539"],
+      "nonRelevant": ["CircuitVerse/cv-frontend-vue#1357", "CircuitVerse/CircuitVerse#7879"]
+    },
+    {
+      "id": "mux-decoder-bitwidth",
+      "category": "cross_terminology",
+      "title": "Multiplexer and decoder bitwidth 32 overflow crash",
+      "description": "Setting bitwidth to 31 or 32 on multiplexer or decoder causes wrong outputs.",
+      "relevant": ["CircuitVerse/cv-frontend-vue#1634", "CircuitVerse/cv-frontend-vue#1639"],
+      "nonRelevant": ["CircuitVerse/CircuitVerse#8350", "CircuitVerse/cv-frontend-vue#1604"]
+    },
+    {
+      "id": "ff-counter-clock",
+      "category": "issue_to_pr",
+      "title": "FF clock causes counter to increment on every edit",
+      "description": "Counter connected to D FF counts extra steps while clock is high.",
+      "relevant": ["CircuitVerse/cv-frontend-vue#1654", "CircuitVerse/cv-frontend-vue#1655"],
+      "nonRelevant": ["CircuitVerse/cv-frontend-vue#1644", "CircuitVerse/cv-frontend-vue#1627"]
+    },
+    {
+      "id": "clock-enabled-toggle",
+      "category": "known_issue_and_pr",
+      "title": "Clock Enabled toggle stays ON after properties panel re-renders",
+      "description": "Checkbox appears checked even when clock is disabled.",
+      "relevant": ["CircuitVerse/cv-frontend-vue#1644", "CircuitVerse/cv-frontend-vue#1645"],
+      "nonRelevant": ["CircuitVerse/cv-frontend-vue#1654", "CircuitVerse/CircuitVerse#7908"]
+    },
+    {
+      "id": "themer-css-vars",
+      "category": "related_cluster",
+      "title": "Theme preview SVG and CSS variables not updating on theme switch",
+      "description": "Stale CSS custom properties remain in themer after switching themes.",
+      "relevant": ["CircuitVerse/cv-frontend-vue#1604", "CircuitVerse/cv-frontend-vue#1612"],
+      "nonRelevant": ["CircuitVerse/cv-frontend-vue#1357", "CircuitVerse/CircuitVerse#8227"]
+    },
+    {
+      "id": "rails-rbs-steep",
+      "category": "cross_repo_backend",
+      "title": "Steep static type check hangs on RBS collection lockfile",
+      "description": "Ruby bundler CI steep check hangs.",
+      "relevant": ["CircuitVerse/CircuitVerse#8227"],
+      "nonRelevant": ["CircuitVerse/cv-frontend-vue#1639", "CircuitVerse/cv-frontend-vue#1539"]
+    },
+    {
+      "id": "false-positive-duplicate-word",
+      "category": "false_positive_negative",
+      "title": "PostgreSQL duplicate key unique constraint violation on project slug",
+      "description": "ActiveRecord::RecordNotUnique when saving project.",
+      "relevant": ["CircuitVerse/CircuitVerse#7879"],
+      "nonRelevant": ["CircuitVerse/cv-frontend-vue#1357", "CircuitVerse/CircuitVerse#7908"]
+    }
+  ]
+}
+
